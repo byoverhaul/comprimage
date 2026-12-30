@@ -96,8 +96,8 @@ jobs:
           sbom: true
           provenance: mode=max
           tags: |
-            ghcr.io/rifkifajarramadhani/comprimage:latest
-            ghcr.io/rifkifajarramadhani/comprimage:${{ github.sha }}
+            ghcr.io/byoverhaul/comprimage:latest
+            ghcr.io/byoverhaul/comprimage:${{ github.sha }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
 

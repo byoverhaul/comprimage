@@ -19,7 +19,7 @@ services:
   # Production: static SPA served by nginx behind the shared Traefik edge proxy.
   web-prod:
     profiles: [prod]
-    image: ghcr.io/rifkifajarramadhani/comprimage:${IMAGE_TAG:-latest}
+    image: ghcr.io/byoverhaul/comprimage:${IMAGE_TAG:-latest}
     build:
       context: .
       target: production
